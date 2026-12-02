@@ -101,4 +101,17 @@ Datasets
 *   [The Big Bad NLP Database](https://datasets.quantumstat.com/)
 *  [Datasets for Machine Learning and Deep Learning](https://sebastianraschka.com/blog/2021/ml-dl-datasets.html)
 *   [Browse State-of-the-Art](https://paperswithcode.com/sota)  
-    
+
+Some articles I found interesting
+
+*	[Roz learns](https://www.youtube.com/watch?v=EJHR3fDhHJ8&t=140s)
+*	[Terminator doesn't](https://youtu.be/fYTOK89w8h0?si=I3cIH2sTZzIsnqeu&t=72)
+*	[A case study in personal ML](https://medium.com/data-science-collective/i-gave-claude-code-9-5-years-of-health-data-to-help-manage-my-thyroid-disease-85fcd8c0449f)
+*	[Why Replacing Developers with AI is Going Horribly Wrong](https://youtu.be/WfjGZCuxl-U?si=xvh1FkfOKnz4B-qA)
+*	[The "Are You Sure?" Problem](https://www.randalolson.com/2026/02/07/the-are-you-sure-problem-why-your-ai-keeps-changing-its-mind/)
+*	[It's (Finally) Bursting...](https://youtu.be/yYe9YrdyJNQ?si=ujYjaiq_To94_-G-)
+*	[How Google KILLED ChatGPT in 2 years](https://www.youtube.com/watch?v=oTAXmydcjFY)
+*	[Who is using AI to code?](https://www.science.org/doi/10.1126/science.adz9311)
+*	[A Guide to Which AI to Use in the Agentic Era](https://www.oneusefulthing.org/p/a-guide-to-which-ai-to-use-in-the?_bhlid=633fbab6e0e65143bf23420b936e3edbddf77d45)
+*	[How AI Will Fail Like The Music Industry](https://youtu.be/YTLnnoZPALI?si=N2HXsAsUagshoBr7)
+*	[No, Artificial Intelligence Is Not Conscious](https://www.theatlantic.com/philosophy/2026/06/no-artificial-intelligence-is-not-conscious/687378/?gift=1ga2TvL-DbuHDQIcYF7oR7CsNA92bD_yo6VqlH7-uco&_bhlid=b174c7d8568462c5c19a1b0d57470982092eaff7)
