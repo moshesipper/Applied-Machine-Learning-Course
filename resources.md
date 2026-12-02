@@ -102,12 +102,11 @@ Datasets
 *  [Datasets for Machine Learning and Deep Learning](https://sebastianraschka.com/blog/2021/ml-dl-datasets.html)
 *   [Browse State-of-the-Art](https://paperswithcode.com/sota)  
 
-Some articles I found interesting
+And Some Links I Found Interesting...
 
 *	[Roz learns](https://www.youtube.com/watch?v=EJHR3fDhHJ8&t=140s)
 *	[Terminator doesn't](https://youtu.be/fYTOK89w8h0?si=I3cIH2sTZzIsnqeu&t=72)
 *	[A case study in personal ML](https://medium.com/data-science-collective/i-gave-claude-code-9-5-years-of-health-data-to-help-manage-my-thyroid-disease-85fcd8c0449f)
-*	[Why Replacing Developers with AI is Going Horribly Wrong](https://youtu.be/WfjGZCuxl-U?si=xvh1FkfOKnz4B-qA)
 *	[The "Are You Sure?" Problem](https://www.randalolson.com/2026/02/07/the-are-you-sure-problem-why-your-ai-keeps-changing-its-mind/)
 *	[It's (Finally) Bursting...](https://youtu.be/yYe9YrdyJNQ?si=ujYjaiq_To94_-G-)
 *	[How Google KILLED ChatGPT in 2 years](https://www.youtube.com/watch?v=oTAXmydcjFY)
