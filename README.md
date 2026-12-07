@@ -299,6 +299,7 @@ Prerequisites: Design of Algorithms, Algebra 2, Calculus 2, Probability and Stat
 
 
 - Large Language Models
+	- [How an LLM Works in 90 Seconds: Tokens to Text Generation](https://youtube.com/shorts/3zSgoUglSGQ?si=hYPqD95pg7rpflhO)
 	- [Introduction to large language models](https://www.youtube.com/watch?v=zizonToFXDs)
 	- [A Tiny Large Language Model (LLM), Coded, and Hallucinating](https://medium.com/@sipper/a-tiny-large-language-model-llm-coded-and-hallucinating-9a427b04eb1a) ![](medium.png)
 	- [How to Train Your GPT](https://github.com/raiyanyahya/how-to-train-your-gpt)
